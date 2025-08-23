@@ -1,0 +1,81 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+     font-family: Arial, sans-serif;
+      background-color: hsl(47, 87%, 63%); /* Yellow background */
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+}
+
+.card {
+      background: hsl(0, 0%, 100%);
+      width: 350px;
+      border-radius: 15px;
+      padding: 20px;
+      box-shadow: 8px 8px 0px hsl(0, 0%, 7%);
+      border: 1px solid hsl(0, 0%, 7%);
+    }
+
+    .card img {
+      width: 100%;
+      border-radius: 10px;
+      margin-bottom: 20px;
+    }
+
+     .tag {
+      display: inline-block;
+      background: hsl(47, 87%, 63%);
+      color: black;
+      font-weight: bold;
+      padding: 5px 10px;
+      border-radius: 5px;
+      font-size: 14px;
+      margin-bottom: 15px;
+    }
+
+     .date {
+      font-size: 14px;
+      color: hsl(0, 0%, 42%);
+      margin-bottom: 15px;
+    }
+
+    .title {
+      font-size: 20px;
+      font-weight: 800;
+      margin-bottom: 15px;
+      cursor: pointer;
+    }
+
+     .title:hover {
+      color: hsl(47, 87%, 63%);
+    }
+
+     .desc {
+      font-size: 15px;
+      color: hsl(0, 0%, 42%);
+      margin-bottom: 20px;
+      line-height: 1.5;
+    }
+
+    .author {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .author img {
+      width: 35px;
+      border-radius: 50%;
+    }
+
+     .author span {
+      font-size: 14px;
+      font-weight: bold;
+      color: hsl(0, 0%, 7%);
+    }
